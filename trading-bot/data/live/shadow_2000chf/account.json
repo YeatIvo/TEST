@@ -9,11 +9,17 @@
     "GLD": "GLDM",
     "SPY": "SPYM"
   },
-  "deposited_chf": 2000,
-  "deposits": [],
-  "last_deposit_month": "2026-11",
+  "deposited_chf": 2300.0,
+  "deposits": [
+    {
+      "date": "2026-12-03",
+      "chf": 300.0,
+      "usd": 353.6276349156264
+    }
+  ],
+  "last_deposit_month": "2026-12",
   "sim": {
-    "cash": 1289.1751777150062,
+    "cash": 1642.8028126306326,
     "date": "2026-12-03",
     "pos": {
       "SPY": 0,
@@ -160,8 +166,22 @@
         "filled_avg_price": 71.93000030517578,
         "placed": "2026-11-30 00:00:00",
         "filled_on": "2026-12-01 00:00:00"
+      },
+      "20261203-GLD-buy-core": {
+        "id": "20261203-GLD-buy-core",
+        "cid": "20261203-GLD-buy-core",
+        "symbol": "GLD",
+        "side": "buy",
+        "qty": 3,
+        "type": "market",
+        "stop": null,
+        "status": "accepted",
+        "filled_qty": 0,
+        "filled_avg_price": null,
+        "placed": "2026-12-03 00:00:00",
+        "filled_on": null
       }
     },
-    "prev_equity": 2303.195181987467
+    "prev_equity": 2656.8228169030936
   }
 }
