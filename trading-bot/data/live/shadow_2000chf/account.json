@@ -19,11 +19,11 @@
   ],
   "last_deposit_month": "2026-12",
   "sim": {
-    "cash": 1422.2525825547964,
-    "date": "2026-12-07",
+    "cash": 1188.0555407228262,
+    "date": "2026-12-08",
     "pos": {
       "SPY": 0,
-      "XLY": 0,
+      "XLY": 2,
       "GLD": 17
     },
     "orders": {
@@ -189,13 +189,27 @@
         "qty": 2,
         "type": "market",
         "stop": null,
-        "status": "accepted",
+        "status": "filled",
+        "filled_qty": 2,
+        "filled_avg_price": 117.04000091552734,
+        "placed": "2026-12-07 00:00:00",
+        "filled_on": "2026-12-08 00:00:00"
+      },
+      "20261208-XLY-stop-dip": {
+        "id": "20261208-XLY-stop-dip",
+        "cid": "20261208-XLY-stop-dip",
+        "symbol": "XLY",
+        "side": "sell",
+        "qty": 2,
+        "type": "stop",
+        "stop": 107.68,
+        "status": "new",
         "filled_qty": 0,
         "filled_avg_price": null,
-        "placed": "2026-12-07 00:00:00",
+        "placed": "2026-12-08 00:00:00",
         "filled_on": null
       }
     },
-    "prev_equity": 2695.042629246691
+    "prev_equity": 2693.6825981187612
   }
 }
