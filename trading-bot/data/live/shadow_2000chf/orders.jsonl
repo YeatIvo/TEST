@@ -7,3 +7,4 @@
 {"cid": "20261127-GLD-sell-core", "symbol": "GLD", "side": "sell", "qty": 1, "price": 72.16000366210938, "component": "core", "reason": "rebalance", "target_value": 990.7214581832447, "sent": "2026-11-28T08:21:55"}
 {"cid": "20261130-GLD-buy-core", "symbol": "GLD", "side": "buy", "qty": 1, "price": 71.7300033569336, "component": "core", "reason": "rebalance", "target_value": 1041.7622875840646, "sent": "2026-12-01T03:02:46"}
 {"cid": "20261203-GLD-buy-core", "symbol": "GLD", "side": "buy", "qty": 3, "price": 73.98999786376953, "component": "core", "reason": "rebalance", "target_value": 1301.9689996343582, "sent": "2026-12-04T11:13:50"}
+{"cid": "20261207-XLY-buy-dip", "symbol": "XLY", "side": "buy", "qty": 2, "price": 117.33000183105469, "component": "sleeve:XLY:dip_rsi10_sma5", "reason": "entry", "target_value": 269.36825981187616, "sent": "2026-12-08T05:23:34"}
