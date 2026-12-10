@@ -222,6 +222,20 @@
         "filled_avg_price": 74.81999969482422,
         "placed": "2026-12-08 00:00:00",
         "filled_on": "2026-12-09 00:00:00"
+      },
+      "20261209-GLD-sell-core": {
+        "id": "20261209-GLD-sell-core",
+        "cid": "20261209-GLD-sell-core",
+        "symbol": "GLD",
+        "side": "sell",
+        "qty": 1,
+        "type": "market",
+        "stop": null,
+        "status": "accepted",
+        "filled_qty": 0,
+        "filled_avg_price": null,
+        "placed": "2026-12-09 00:00:00",
+        "filled_on": null
       }
     },
     "prev_equity": 2687.405607861498

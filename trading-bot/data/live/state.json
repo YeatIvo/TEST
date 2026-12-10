@@ -7,9 +7,9 @@
   "pending": [],
   "hwm": 100228.85,
   "borrow_blocked": false,
-  "last_run": "2026-12-08",
+  "last_run": "2026-12-09",
   "last_morning": "2026-12-09",
-  "runs": 15,
+  "runs": 16,
   "sleeves": {
     "sleeve:QQQ:brk_hi50_lo20": {
       "status": "flat",
@@ -61,7 +61,7 @@
       "shares": 81,
       "entry_px": 116.44,
       "entry_date": "2026-12-08",
-      "hold_days": 1,
+      "hold_days": 2,
       "stop_cid": "20261208-XLY-stop-dip",
       "exit_date": null,
       "size": 0.1
