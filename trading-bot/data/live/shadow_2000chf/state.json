@@ -1,12 +1,12 @@
 {
   "core": {
     "holdings": {
-      "GLD": 18
+      "GLD": 17
     }
   },
   "pending": [
     {
-      "cid": "20261209-GLD-sell-core",
+      "cid": "20261210-GLD-sell-core",
       "symbol": "GLD",
       "side": "sell",
       "qty": 1,
@@ -15,9 +15,9 @@
   ],
   "hwm": 2716.958079758623,
   "borrow_blocked": false,
-  "last_run": "2026-12-09",
-  "last_morning": "2026-12-09",
-  "runs": 14,
+  "last_run": "2026-12-10",
+  "last_morning": "2026-12-10",
+  "runs": 15,
   "sleeves": {
     "sleeve:XLI:down3_sma5": {
       "status": "flat",
@@ -50,7 +50,7 @@
       "shares": 2,
       "entry_px": 117.04000091552734,
       "entry_date": "2026-12-08",
-      "hold_days": 2,
+      "hold_days": 3,
       "stop_cid": "20261208-XLY-stop-dip",
       "exit_date": "2026-11-19",
       "size": 0.1,
