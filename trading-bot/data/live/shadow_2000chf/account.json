@@ -19,12 +19,12 @@
   ],
   "last_deposit_month": "2026-12",
   "sim": {
-    "cash": 1188.0306987733634,
-    "date": "2026-12-10",
+    "cash": 1261.6738590783866,
+    "date": "2026-12-11",
     "pos": {
       "SPY": 0,
       "XLY": 2,
-      "GLD": 17
+      "GLD": 16
     },
     "orders": {
       "20261117-SPY-buy-dow": {
@@ -245,13 +245,13 @@
         "qty": 1,
         "type": "market",
         "stop": null,
-        "status": "accepted",
-        "filled_qty": 0,
-        "filled_avg_price": null,
+        "status": "filled",
+        "filled_qty": 1,
+        "filled_avg_price": 73.68000030517578,
         "placed": "2026-12-10 00:00:00",
-        "filled_on": null
+        "filled_on": "2026-12-11 00:00:00"
       }
     },
-    "prev_equity": 2716.958079758623
+    "prev_equity": 2657.9207363099845
   }
 }

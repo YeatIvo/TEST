@@ -1,22 +1,14 @@
 {
   "core": {
     "holdings": {
-      "GLD": 17
+      "GLD": 16
     }
   },
-  "pending": [
-    {
-      "cid": "20261210-GLD-sell-core",
-      "symbol": "GLD",
-      "side": "sell",
-      "qty": 1,
-      "component": "core"
-    }
-  ],
+  "pending": [],
   "hwm": 2716.958079758623,
   "borrow_blocked": false,
   "last_run": "2026-12-10",
-  "last_morning": "2026-12-10",
+  "last_morning": "2026-12-11",
   "runs": 15,
   "sleeves": {
     "sleeve:XLI:down3_sma5": {
