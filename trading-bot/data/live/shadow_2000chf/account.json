@@ -203,7 +203,7 @@
         "qty": 2,
         "type": "stop",
         "stop": 107.68,
-        "status": "new",
+        "status": "canceled",
         "filled_qty": 0,
         "filled_avg_price": null,
         "placed": "2026-12-08 00:00:00",
@@ -250,6 +250,34 @@
         "filled_avg_price": 73.68000030517578,
         "placed": "2026-12-10 00:00:00",
         "filled_on": "2026-12-11 00:00:00"
+      },
+      "20261217-XLY-sell-dip": {
+        "id": "20261217-XLY-sell-dip",
+        "cid": "20261217-XLY-sell-dip",
+        "symbol": "XLY",
+        "side": "sell",
+        "qty": 2,
+        "type": "market",
+        "stop": null,
+        "status": "accepted",
+        "filled_qty": 0,
+        "filled_avg_price": null,
+        "placed": "2026-12-17 00:00:00",
+        "filled_on": null
+      },
+      "20261217-GLD-buy-core": {
+        "id": "20261217-GLD-buy-core",
+        "cid": "20261217-GLD-buy-core",
+        "symbol": "GLD",
+        "side": "buy",
+        "qty": 1,
+        "type": "market",
+        "stop": null,
+        "status": "accepted",
+        "filled_qty": 0,
+        "filled_avg_price": null,
+        "placed": "2026-12-17 00:00:00",
+        "filled_on": null
       }
     },
     "prev_equity": 2645.9338383264335

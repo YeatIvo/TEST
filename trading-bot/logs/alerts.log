@@ -105,3 +105,9 @@ Engine QQQ unter 200-Tage-Linie → Core hält morgen GLD mit 45% des Kontos
 Equity $94,135 · Tagesänderung -0.27%
 • keine Orders
 2026-12-18T05:50:20 ❌ Bot-Fehler 2026-12-18: {"available":"0","code":40310000,"existing_qty":"81","held_for_orders":"81","message":"insufficient qty available for order (requested: 81, available: 0)","related_orders":["7b75a213-a634-4e08-b64f-e1a96b008682"],"symbol":"XLY"}
+2026-12-18T13:15:36 🌙 Abend-Lauf 2026-12-17
+Engine QQQ unter 200-Tage-Linie → Core hält morgen GLD mit 47% des Kontos
+Equity $93,991 · Tagesänderung -0.58%
+• SELL 81 XLY (dip_rsi10_sma5, exit)
+• BUY 7 GLD (core, rebalance)
+2026-12-18T13:15:37 ⏰ Abend-Lauf für 2026-12-17 wird knapp (Open bald) – wird jetzt versucht.

@@ -163,3 +163,6 @@
 2026-12-17T14:15:11-05:00 Schatten 2000 CHF morning: ok
 2026-12-17T18:49:35-05:00 nichts zu tun
 2026-12-18T00:50:20-05:00 FEHLER: alpaca.common.exceptions.APIError: {"available":"0","code":40310000,"existing_qty":"81","held_for_orders":"81","message":"insufficient qty available for order (requested: 81, available: 0)","related_orders":["7b75a213-a634-4e08-b64f-e1a96b008682"],"symbol":"XLY"}
+2026-12-18T08:15:36-05:00 Abend-Lauf 2026-12-17: ok Orders=2
+2026-12-18T08:15:37-05:00 Schatten 1000 CHF evening: ok
+2026-12-18T08:15:37-05:00 Schatten 2000 CHF evening: ok
