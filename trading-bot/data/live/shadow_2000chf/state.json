@@ -7,9 +7,9 @@
   "pending": [],
   "hwm": 2716.958079758623,
   "borrow_blocked": false,
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "last_morning": "2026-12-18",
-  "runs": 19,
+  "runs": 20,
   "sleeves": {
     "sleeve:XLI:down3_sma5": {
       "status": "flat",
