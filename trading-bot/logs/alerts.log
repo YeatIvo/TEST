@@ -119,3 +119,7 @@ Engine QQQ unter 200-Tage-Linie → Core hält morgen GLD mit 48% des Kontos
 Equity $93,922 · Tagesänderung -0.65%
 • keine Orders
 2026-12-19T14:57:21 📋 - Abend-Läufe ok: 4 · Stopps: 1 · ohne Lauf (inkl. Feiertage): 1 | - Konto: $94,672 → $93,922 (-0.79%) | - ⛔ 2026-12-15: Daten nicht von heute: ['GLD', 'QQQ', 'SPY', 'XLI', 'XLY'] | - Orders: 2 sell 81 XLY, buy 7 GLD | - AI-Layer: aus (keine Fed-Calls verwendet) | - Paper vs. Backtest: - Fazit: ⚠️ Unerklärte Lücken (rules) – Bot tut etwas, das die Regeln nicht sagen. Prüfen! | - QQQ:brk_hi50_lo20 (QQQ): Live-DD 0.0% von Kill-Line 30.4% · 0 Live-Trades · flat | - XLK:dip_rsi10_sma5 (XLK): Live-DD 0.0% von Kill-Line 20.4% · 0 Live-Trades · flat | - XLI:down3_sma5 (XLI): Live-DD 0.0% von Kill-Lin
+2026-12-22T06:59:06 🌙 Abend-Lauf 2026-12-21
+Engine QQQ unter 200-Tage-Linie → Core hält morgen GLD mit 52% des Kontos
+Equity $93,319 · Tagesänderung -0.64%
+• BUY 16 GLD (core, rebalance)
