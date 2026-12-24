@@ -5,7 +5,7 @@
   "start_usd": 1196.2724297301495,
   "sim": {
     "cash": 798.451538070146,
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "pos": {
       "GLD": 1,
       "XLY": 0
@@ -80,8 +80,22 @@
         "filled_avg_price": 331.42999267578125,
         "placed": "2026-11-23 00:00:00",
         "filled_on": "2026-11-24 00:00:00"
+      },
+      "20261223-GLD-buy-core": {
+        "id": "20261223-GLD-buy-core",
+        "cid": "20261223-GLD-buy-core",
+        "symbol": "GLD",
+        "side": "buy",
+        "qty": 1,
+        "type": "market",
+        "stop": null,
+        "status": "accepted",
+        "filled_qty": 0,
+        "filled_avg_price": null,
+        "placed": "2026-12-23 00:00:00",
+        "filled_on": null
       }
     },
-    "prev_equity": 1129.7415466150678
+    "prev_equity": 1128.1315307459272
   }
 }

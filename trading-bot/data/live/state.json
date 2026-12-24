@@ -4,12 +4,20 @@
       "GLD": 147
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "cid": "20261223-GLD-buy-core",
+      "symbol": "GLD",
+      "side": "buy",
+      "qty": 21,
+      "component": "core"
+    }
+  ],
   "hwm": 100228.85,
   "borrow_blocked": false,
-  "last_run": "2026-12-21",
+  "last_run": "2026-12-23",
   "last_morning": "2026-12-23",
-  "runs": 23,
+  "runs": 24,
   "sleeves": {
     "sleeve:QQQ:brk_hi50_lo20": {
       "status": "flat",
