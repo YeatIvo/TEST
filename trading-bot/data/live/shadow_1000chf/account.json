@@ -4,10 +4,10 @@
   "fx_start": 0.8359299898147583,
   "start_usd": 1196.2724297301495,
   "sim": {
-    "cash": 798.451538070146,
-    "date": "2026-12-23",
+    "cash": 465.28503807014596,
+    "date": "2026-12-24",
     "pos": {
-      "GLD": 1,
+      "GLD": 2,
       "XLY": 0
     },
     "orders": {
@@ -89,13 +89,13 @@
         "qty": 1,
         "type": "market",
         "stop": null,
-        "status": "accepted",
-        "filled_qty": 0,
-        "filled_avg_price": null,
+        "status": "filled",
+        "filled_qty": 1,
+        "filled_avg_price": 333.0,
         "placed": "2026-12-23 00:00:00",
-        "filled_on": null
+        "filled_on": "2026-12-24 00:00:00"
       }
     },
-    "prev_equity": 1128.1315307459272
+    "prev_equity": 1129.7615356287397
   }
 }
