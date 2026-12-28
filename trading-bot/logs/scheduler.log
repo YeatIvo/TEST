@@ -220,3 +220,6 @@
 2026-12-27T14:04:19-05:00 nichts zu tun
 2026-12-27T19:11:37-05:00 nichts zu tun
 2026-12-28T02:18:01-05:00 nichts zu tun
+2026-12-28T14:23:18-05:00 Morgen-Check 2026-12-28: {'date': Timestamp('2026-12-28 00:00:00'), 'notes': [], 'pending_left': 0}
+2026-12-28T14:23:18-05:00 Schatten 1000 CHF morning: ok
+2026-12-28T14:23:18-05:00 Schatten 2000 CHF morning: ok
