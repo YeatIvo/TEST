@@ -230,3 +230,6 @@
 2026-12-29T16:29:19-05:00 Morgen-Check 2026-12-29: {'date': Timestamp('2026-12-29 00:00:00'), 'notes': [], 'pending_left': 0}
 2026-12-29T16:29:19-05:00 Schatten 1000 CHF morning: ok
 2026-12-29T16:29:20-05:00 Schatten 2000 CHF morning: ok
+2026-12-29T21:57:29-05:00 Abend-Lauf 2026-12-29: ok Orders=0
+2026-12-29T21:57:30-05:00 Schatten 1000 CHF evening: ok
+2026-12-29T21:57:31-05:00 Schatten 2000 CHF evening: ok
