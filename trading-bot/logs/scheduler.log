@@ -238,3 +238,6 @@
 2026-12-30T14:51:44-05:00 Schatten 1000 CHF morning: ok
 2026-12-30T14:51:45-05:00 Schatten 2000 CHF morning: ok
 2026-12-30T20:16:35-05:00 STOPP: Daten nicht von heute: ['GLD', 'QQQ', 'SPY', 'XLI', 'XLY']
+2026-12-31T04:48:05-05:00 Abend-Lauf 2026-12-30: ok Orders=0
+2026-12-31T04:48:06-05:00 Schatten 1000 CHF evening: ok
+2026-12-31T04:48:07-05:00 Schatten 2000 CHF evening: ok
