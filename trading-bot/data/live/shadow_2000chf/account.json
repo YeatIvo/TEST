@@ -306,6 +306,20 @@
         "filled_avg_price": 71.88999938964844,
         "placed": "2026-12-23 00:00:00",
         "filled_on": "2026-12-24 00:00:00"
+      },
+      "20261231-XLY-buy-dip": {
+        "id": "20261231-XLY-buy-dip",
+        "cid": "20261231-XLY-buy-dip",
+        "symbol": "XLY",
+        "side": "buy",
+        "qty": 4,
+        "type": "market",
+        "stop": null,
+        "status": "accepted",
+        "filled_qty": 0,
+        "filled_avg_price": null,
+        "placed": "2026-12-31 00:00:00",
+        "filled_on": null
       }
     },
     "prev_equity": 2593.773228093127

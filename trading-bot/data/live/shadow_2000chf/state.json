@@ -4,12 +4,20 @@
       "GLD": 22
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "cid": "20261231-XLY-buy-dip",
+      "symbol": "XLY",
+      "side": "buy",
+      "qty": 4,
+      "component": "sleeve:XLY:dip_rsi10_sma5"
+    }
+  ],
   "hwm": 2716.958079758623,
   "borrow_blocked": false,
-  "last_run": "2026-12-30",
+  "last_run": "2026-12-31",
   "last_morning": "2026-12-31",
-  "runs": 26,
+  "runs": 27,
   "sleeves": {
     "sleeve:XLI:down3_sma5": {
       "status": "flat",
@@ -37,7 +45,7 @@
       ]
     },
     "sleeve:XLY:dip_rsi10_sma5": {
-      "status": "flat",
+      "status": "pending_entry",
       "symbol": "XLY",
       "shares": 0,
       "entry_px": 117.04000091552734,
@@ -45,7 +53,7 @@
       "hold_days": 7,
       "stop_cid": null,
       "exit_date": "2026-12-18",
-      "size": 0.1,
+      "size": 0.2,
       "closed": [
         0.01911142896837381,
         -0.012949526686714341
